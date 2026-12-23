@@ -16,10 +16,10 @@ import tensorflow as tf
 TFV = '.'.join(tf.__version__.split('.')[:2])
 !pip install -q "tf-keras~={TFV}.0"          # Keras 2, same version as TensorFlow
 
-!git clone https://github.com/<user>/<repo>.git
+!git clone https://github.com/Sandrina3/Cell_instance_seg_2026_EdPurpose.git
 import sys
-sys.path.insert(0, '<repo>')                  # mrcnn
-sys.path.insert(0, '<repo>/samples/cell')     # cell.py
+sys.path.insert(0, 'Cell_instance_seg_2026_EdPurpose')                  # mrcnn
+sys.path.insert(0, 'Cell_instance_seg_2026_EdPurpose/samples/cell')     # cell.py
 
 import cell
 from mrcnn import utils, visualize, model as modellib
