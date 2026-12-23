@@ -1,0 +1,12 @@
+# On Colab everything is already installed except tf-keras,
+# which must match the installed TensorFlow version (e.g. tf-keras~=2.19.0 for TF 2.19).
+tensorflow>=2.16
+tf-keras
+numpy
+scipy
+scikit-image
+h5py
+pandas
+matplotlib
+ipython
+packaging
